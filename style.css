@@ -10,6 +10,12 @@ body {
   font-size: 16px;
   line-height: 1.8;
 }
+/* ---------- Smooth Scrolling ---------- */
+
+html {
+  scroll-behavior: smooth;
+}
+
 /* ---------- Header ---------- */
 
 header {
