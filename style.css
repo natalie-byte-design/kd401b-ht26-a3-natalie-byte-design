@@ -138,6 +138,42 @@ aside a:hover {
   text-decoration: underline;
 }
 
+/* ---------- Project List ---------- */
+
+.project-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+}
+
+.project-list li {
+  background-color: #f5f2eb;
+  border-left: 4px solid #829b83;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+}
+
+.project-list h3 {
+  margin-top: 0;
+  color: #344c3d;
+}
+
+.project-list p {
+  margin-bottom: 10px;
+}
+
+.project-list a {
+  color: #617c65;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.project-list a:hover {
+  color: #344c3d;
+  text-decoration: underline;
+}
+
 /* ---------- Footer ---------- */
 
 footer {
